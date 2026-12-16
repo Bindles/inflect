@@ -1,5 +1,4 @@
 #![forbid(unsafe_code)]
-#![warn(missing_docs)]
 //! English word inflections shaped like the Python `inflection` package
 //! (itself a port of Ruby on Rails' inflector).
 //!
