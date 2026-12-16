@@ -1,0 +1,16 @@
+[package]
+name = "inflect"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT"
+authors = ["Bindles"]
+description = "English word inflections shaped like the inflection package: pluralize, singularize, camelize, underscore, ordinalize and friends."
+repository = "https://github.com/Bindles/inflect"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/inflect"
+readme = "README.md"
+keywords = ["rustports", "rust", "python"]
+categories = ["development-tools"]
+
+[dependencies]
+deunicode = { version = "1" }
